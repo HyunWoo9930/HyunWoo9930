@@ -1,149 +1,261 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,5,6&height=200&section=header&text=Backend%20Developer&fontSize=50&fontColor=fff" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,50:6D28D9,100:A78BFA&height=220&section=header&text=Backend%20Engineer&fontSize=52&fontColor=fff&desc=Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20Kubernetes&descAlignY=75&descSize=18" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+%2F+Spring+Boot+Backend+Developer;Kubernetes+%26+DevOps+Enthusiast;Always+Learning%2C+Always+Building)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Java+%2F+Spring+Boot+Backend+Developer;Builds%2C+Deploys%2C+and+Monitors+to+the+End;Kubernetes+%26+DevOps+Enthusiast)](https://git.io/typing-svg)
+
+<br/>
+
+![HUFS](https://img.shields.io/badge/HUFS-전자물리학%20%2F%20컴퓨터공학%20복수전공-6D28D9?style=flat-square&logo=googlescholar&logoColor=white)
+![SSAFY](https://img.shields.io/badge/SSAFY-15기-4C1D95?style=flat-square&logo=samsung&logoColor=white)
+![Location](https://img.shields.io/badge/Seoul,%20Korea-1E1B4B?style=flat-square&logo=googlemaps&logoColor=A78BFA)
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.ohw.co.kr-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.ohw.co.kr)
+[![Velog](https://img.shields.io/badge/Velog-Tech%20Blog-4C1D95?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@ohw9930)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-오현우-0A66C2?style=for-the-badge&logo=inspire&logoColor=white)](https://www.linkedin.com/in/%ED%98%84%EC%9A%B0-%EC%98%A4-31b445164/)
+[![Email](https://img.shields.io/badge/Email-hw62459930@gmail.com-312E81?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hw62459930@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-HyunWoo9930-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HyunWoo9930)
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=HyunWoo9930&color=6D28D9&style=flat-square)
+![Followers](https://img.shields.io/github/followers/HyunWoo9930?style=flat-square&color=6D28D9&labelColor=1E1B4B)
+![Stars](https://img.shields.io/github/stars/HyunWoo9930?style=flat-square&color=A78BFA&labelColor=1E1B4B)
 
 </div>
 
-![Profile Views](https://komarev.com/ghpvc/?username=HyunWoo9930&color=brightgreen)
+---
 
-<div style="display:flex; justify-content:center; align-items:center; gap:20px;">
-  <a href="https://solved.ac/ohw9930/">
-    <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=ohw9930" alt="Solved.ac Badge" style="width:400px; height:auto;">
-  </a>
-  <a href="https://velog.io/@ohw9930/posts">
-    <img src="https://velog-readme-stats.vercel.app/api?name=ohw9930" alt="Velog Stats" style="width:530px; height:auto;">
-  </a>
-</div>
+## 🧑‍💻 About
 
+Java / Spring Boot 기반 백엔드 개발자입니다. 코드 작성에서 끝나지 않고 K8s 배포, Prometheus/Grafana 모니터링, 성능 튜닝까지 서비스의 전체 생명주기를 책임지는 것을 지향합니다.
 
+- 🏢 **AtlasNetworks** 산업기능요원 — SKT 네트워크 스위치 데이터 파이프라인 운영 (250+ 스위치, 일 10,000+ 건 처리)
+- 🎓 **SSAFY 15기** 재학 중 (2026.01 ~ )
+- ⚡ RabbitMQ Consumer 병렬화로 데이터 손실률 **70% → 10%**, 지도 검색 API p95 **16s → 562ms** 등 측정 가능한 개선 경험
+- 🦁 멋쟁이사자처럼 13기 대표 — 30+ 개발자 리딩, 배포 완수율 60% → 100%
 
-## 💼 Currently
-- 🦁 **SSAFY 15기** (2026.01 ~ )
-- 🎓 한국외국어대학교 전자물리학과/컴퓨터공학부 복수전공
-- 💻 AtlasNetworks 산업기능요원 (Backend Engineer)
+```yaml
+open_to: ["Backend Engineer", "Platform / DevOps", "Java · Kotlin · Spring Ecosystem"]
+```
 
-## 🚀 Recent Projects
-* **rumiClean** — 에어비엔비 호스트와 청소업체를 연결하는 플랫폼  
-  - AWS EC2 기반 Kubernetes(K8s), Prometheus, Grafana, ArgoCD  
-  - 서버 운영 및 모니터링 환경 구축
-  - QA 사이트 운영
-* **Wedit** — 결혼 준비 통합 플랫폼 *(2025 Kakao X Goorm 시즌톤 우수상)*  
-  - Spring Boot, QueryDSL, JWT, OAuth2, AWS, Kubernetes  
-    
-## 🏆 Awards & Activities
-
-### 2026
-- 🎯 **SSAFY 15기** 진행중
-- 🎁 SSAFY X Kakao Tech Bootcamp AI Hackathon
-
-### 2025
-- 🥈 **Kakao X Goorm 시즌톤** 우수상
-- 💡 **HUFS Coding Festival** 은상 (2025.11.28)
-- 🚀 KAIST ICISTS GRAFFITI 2025 AI 스타트업 Hackathon
-- 📝 외교 공공데이터 공모전 
-- 📄 K-HTML Hackathon (2025.08.29~2025.08.30)
-- 🎁 Hufs Challkathon 
-
-### 2024
-- 🥇 **Hufsthon 융합 Hackathon** 최우수상 (2024.11.16)
-- 🎁 **구름톤 유니브 3기 단품톤** Lottifiles 특별상 (2024.11.23 ~ 2024.11.24)
-- 🥇 **멋쟁이사자처럼 12기 MiniProject** 대상
-- 🦁 **멋쟁이사자처럼 13기 대표** (30+ 개발자 리딩)
-- 🏃 LikeLion 중앙 Hackathon (2024.08.06 ~ 2024.08.07)
-- 🚀 KAIST SPARCS AI 스타트업 Hackathon (2024.07.29 ~ 2024.08.01)
-- 💡 Hufsummer Hackathon (2024.06.28 ~ 2024.06.29)
-- 📝 고용노동 공공데이터 활용 공모전 ( ~ 2024.07.21)
-
-### 2021 ~ 2024
-- 💼 **AtlasNetworks BackEnd Engineer** (2021.11 ~ 2024.02)
-  - Spring Boot, Flutter 기반 SKT 하청 프로젝트
-
-## 🥈Certificate
-- **정보처리기사** (2026.06.12)
-- **Samsung SW 역량테스트 A형** (2026.02.19)
-- **SQLD** (2026.03.20)
-- **정보처리기능사** (2023.09.20)
-- **TOEIC 830** (2025.11.06)
-- **Opic IM1** (2026.02.20)
-
-## 📌 Blog & Contact
-[![Velog](https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@ohw9930)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HyunWoo9930)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hw62459930@gmail.com)
+---
 
 ## 🛠️ Tech Stack
 
-### Backend
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=Spring-Security&logoColor=white)
-![JPA](https://img.shields.io/badge/JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![QueryDSL](https://img.shields.io/badge/QueryDSL-0096D6?style=for-the-badge&logo=databricks&logoColor=white)
-
-### AI & ML
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-### DevOps & Infrastructure
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-
-### Database & Message Queue
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![ElasticSearch](https://img.shields.io/badge/ElasticSearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
-
-### Mobile & Game
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-
-### Other Languages
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-### Tools & Environment
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
-
-## 📊 GitHub Stats
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HyunWoo9930&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HyunWoo9930&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180" />
+
+### Languages
+<img src="https://skillicons.dev/icons?i=java,kotlin,python,c,cpp,cs&theme=dark" />
+
+### Backend & Databases
+<img src="https://skillicons.dev/icons?i=spring,hibernate,mysql,postgres,redis,rabbitmq,elasticsearch&theme=dark" />
+
+### Cloud, DevOps & Tooling
+<img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,linux,prometheus,grafana,githubactions,nginx&theme=dark" />
+
+### Mobile & Etc
+<img src="https://skillicons.dev/icons?i=flutter,dart,unity,pytorch,tensorflow,idea,figma,notion&theme=dark" />
+
 </div>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=HyunWoo9930&theme=tokyonight&hide_border=true)
+---
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=HyunWoo9930&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
+## 🤖 AI / ML Expertise
 
-### 🏆 GitHub Trophies
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=HyunWoo9930&theme=tokyonight&no-frame=true&no-bg=true&column=7" />
+
+| Domain | Proficiency | Details |
+|:---|:---:|:---|
+| **LLM Application** | ★★★★☆ | GPT-4o / 4o-mini 태스크 복잡도별 티어링, RabbitMQ 비동기 LLM 워커, RAG 파이프라인 (법령 500+ 조문 3-tier RAG) |
+| **VLM / Vision** | ★★★☆☆ | Qwen2.5-VL 기반 VQA (Kaggle LB 0.94495), GPT-4o Vision + OCR 도면 분석 파이프라인 |
+| **Deep Learning** | ★★★☆☆ | 멀티모달 폐암 조기 예측 (ResNet-18 + FC, 정확도 96.5%, 단일 모달 대비 +7.3%p) — 학부 졸업논문 |
+| **MLOps 연계** | ★★★☆☆ | Spring Boot ↔ Flask AI 서버 연동, 앙상블 전략 설계 (Optuna Bayesian Optimization, Stacking) |
+
 </div>
 
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,5,6&height=150&section=footer" />
+## 🚀 Featured Projects
+
+<details>
+<summary><b>🧹 RumiClean — 에어비앤비 호스트 ↔ 청소업체 O2O 매칭 플랫폼</b></summary>
+<br/>
+
+에어비앤비 호스트와 전문 청소업체를 연결하는 O2O 마켓플레이스. **6인 팀 백엔드 리드**로 API 설계, 성능 최적화, 인프라/모니터링 전반을 담당했습니다.
+
+| 항목 | 내용 |
+|:---|:---|
+| **Stack** | Java 21 · Spring Boot 3.x · JPA · QueryDSL · MySQL 8 · Redis · K3s · ArgoCD · Prometheus · Grafana · Loki · GitHub Actions |
+| **Scale** | cleaning_requests 약 3만 건 · 옵션 4.5만 건 · JMeter 부하 테스트 45,000 req (3,000 users) 에러율 0% |
+| **Performance** | 지도 검색 API **p95 16s → 562ms** (쿼리 209ms → 65ms) — 줌레벨별 쿼리 분리(Bounds/Cluster/Marker), 카디널리티 기반 복합 인덱스, JPA Projection |
+| **Infra** | K3s + HPA로 pod당 40,000 req 처리, Sealed Secrets, CPU limit/probe 튜닝으로 고부하 재시작 이슈 해결 |
+| **Quality** | Playwright 기반 QA 자동화 사이트 운영 (15개 테스트 시나리오) |
+| **Repository** | 🔒 Private |
+
+EXPLAIN ANALYZE 기반 병목 분석 → 인덱스/쿼리 구조 개선 → 부하 테스트 검증까지, "측정하고 개선하고 다시 측정하는" 사이클을 끝까지 돌린 프로젝트입니다.
+
+</details>
+
+<details>
+<summary><b>📚 StudyPot — AI 팀장이 있는 스터디 관리 플랫폼 (SSAFY 관통 프로젝트)</b></summary>
+<br/>
+
+주간 스터디 사이클(과제 → 수행 체크 → 미수행 사유 → AI 회고 챗봇)을 AI가 팀장처럼 관리해주는 플랫폼. **2인 팀** 백엔드 담당.
+
+| 항목 | 내용 |
+|:---|:---|
+| **Stack** | Java · Spring Boot · MySQL · RabbitMQ · OpenAI API (GPT-4o / 4o-mini) |
+| **Architecture** | RabbitMQ 기반 **LLM 비동기 워커** — API 응답과 LLM 처리 분리로 사용자 대기시간 최소화 |
+| **Data Modeling** | 5개 도메인 **21엔티티 ERD** (v0.1 → v0.6 반복 개선), 자주 조회하는 키는 컬럼 + 가변 데이터는 JSON인 MySQL 하이브리드 구조 |
+| **Engineering Culture** | **ADR 5건** 작성 — 기술 선택의 근거를 문서로 남기는 의사결정 프로세스 |
+| **Cost Design** | 태스크 복잡도에 따른 GPT-4o / 4o-mini 티어링으로 LLM 비용 최적화 |
+
+</details>
+
+<details>
+<summary><b>💍 Wedit — 결혼 준비 통합 플랫폼 <i>(GoormThon 2024 LottieFiles 특별상)</i></b></summary>
+<br/>
+
+웨딩 벤더 탐색부터 계약·결제까지 이어지는 결혼 준비 플랫폼.
+
+| 항목 | 내용 |
+|:---|:---|
+| **Stack** | Java 21 · Spring Boot 3.5.x · MySQL · QueryDSL · OAuth2 + JWT · AWS S3 · Kubernetes |
+| **Payment** | TossPayments **에스크로 결제** 연동 |
+| **File Handling** | S3 Presigned URL 기반 업로드 파이프라인 |
+| **Search** | QueryDSL 동적 조건 검색 구현 |
+| **Recognition** | 🏆 구름톤 유니브 3기 단풍톤 LottieFiles 특별상 |
+
+</details>
+
+---
+
+## 💼 Experience
+
+### Backend Engineer · **AtlasNetworks** <sub>(SKT 파트너사)</sub>
+`2021.11 — 2024.02` · 산업기능요원
+
+SKT 네트워크 스위치 데이터 수집 파이프라인의 백엔드를 담당했습니다.
+
+- SSH 원격 접속으로 **250+ 스위치**, 일 **10,000+ 건** CMD 응답 수집/처리 파이프라인 운영
+- RabbitMQ Consumer **1대 → 4대 병렬화** + auto-ack → **manual ack(nack/DLQ)** 전환으로 데이터 손실률 **70% → 10%**, 처리 속도 **+20%**
+- Kafka / ElasticSearch 파이프라인 안정화, Grafana 모니터링 대시보드 구축
+- 잦은 발주사 요구사항 변경을 회의 체계·문서화 개선으로 관리
+
+`Java` `Spring Boot` `RabbitMQ` `Kafka` `ElasticSearch` `Grafana` `Flutter`
+
+---
+
+## 🏆 Achievements
+
+<div align="center">
+
+| Recognition | Details |
+|:---|:---|
+| 🥇 **HufsThon 융합해커톤 최우수상** | 소상공인 AI 입지 추천 서비스 (2024.11) |
+| 🥈 **Kakao X Goorm 시즌톤 우수상** | 2025 |
+| 🏅 **GoormThon 유니브 3기 LottieFiles 특별상** | Wedit 웨딩 플랫폼 (2024.11) |
+| 🥈 **HUFS Coding Festival 은상** | 2025.11 |
+| 🥇 **멋쟁이사자처럼 12기 미니프로젝트 대상** | 2024 |
+| 🦁 **멋쟁이사자처럼 13기 대표** | 30+ 개발자 리딩 · 배포 완수율 60% → 100% |
+| 🚀 **SSAFY × Kakao Tech Bootcamp AI Hackathon** | AI 인허가 도우미 — VLM + Rule Engine + 3-tier RAG (2026) |
+
+</div>
+
+---
+
+## 📜 Certifications
+
+<div align="center">
+
+### 국가기술자격
+![정보처리기사](https://img.shields.io/badge/정보처리기사-2026.06-6D28D9?style=for-the-badge&logo=googletasks&logoColor=white)
+![SQLD](https://img.shields.io/badge/SQLD-2026.03-4C1D95?style=for-the-badge&logo=mysql&logoColor=white)
+![정보처리기능사](https://img.shields.io/badge/정보처리기능사-2023.09-312E81?style=for-the-badge&logo=googletasks&logoColor=white)
+
+### 역량 · 어학
+![Samsung SW A형](https://img.shields.io/badge/Samsung%20SW%20역량테스트%20A형-2026.02-1E1B4B?style=for-the-badge&logo=samsung&logoColor=white)
+![TOEIC](https://img.shields.io/badge/TOEIC-830-6D28D9?style=for-the-badge&logo=bookstack&logoColor=white)
+![OPIc](https://img.shields.io/badge/OPIc-IM1-4C1D95?style=for-the-badge&logo=bookstack&logoColor=white)
+
+</div>
+
+---
+
+## ⚔️ Coding Profiles
+
+<div align="center">
+
+[![Solved.ac](http://mazassumnida.wtf/api/v2/generate_badge?boj=ohw9930)](https://solved.ac/ohw9930/)
+
+![Baekjoon](https://img.shields.io/badge/Baekjoon-Gold%20Tier-EFBF04?style=for-the-badge&logo=baekjoon&logoColor=white)
+![Language](https://img.shields.io/badge/Solve%20with-Java-6D28D9?style=for-the-badge&logo=openjdk&logoColor=white)
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=HyunWoo9930&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&bg_color=0d1117" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HyunWoo9930&layout=compact&theme=midnight-purple&hide_border=true&langs_count=8&bg_color=0d1117" height="180" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=HyunWoo9930&theme=midnight-purple&hide_border=true&background=0d1117" />
+</div>
+
+---
+
+## 🏅 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=HyunWoo9930&theme=discord&no-frame=true&no-bg=true&column=7" />
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=HyunWoo9930&bg_color=0d1117&color=a78bfa&line=6d28d9&point=c4b5fd&area=true&hide_border=true)](https://github.com/HyunWoo9930)
+
+---
+
+## 🎯 Current Focus
+
+```yaml
+learning:
+  - "김영한 JPA 로드맵 — 영속성 컨텍스트부터 성능 최적화까지"
+  - "Kubernetes 운영 심화 (HPA 튜닝, 리소스 최적화)"
+building:
+  - "StudyPot — LLM 비동기 워커 기반 AI 스터디 플랫폼"
+  - "RumiClean — 프로덕션 HA 아키텍처 마이그레이션"
+exploring:
+  - "LLM 서빙 아키텍처와 비용 최적화"
+  - "관측 가능성(Observability) — Prometheus / Grafana / Loki 스택"
+open_to:
+  - "Backend Engineer 포지션"
+  - "기술 블로그 협업 & 스터디"
+```
+
+---
+
+## 🔗 Connect
+
+<div align="center">
+
+[![Gmail](https://img.shields.io/badge/Gmail-hw62459930@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hw62459930@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-HyunWoo9930-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HyunWoo9930)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-오현우-0A66C2?style=for-the-badge&logo=inspire&logoColor=white)](https://www.linkedin.com/in/%ED%98%84%EC%9A%B0-%EC%98%A4-31b445164/)
+[![Velog](https://img.shields.io/badge/Velog-@ohw9930-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@ohw9930)
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.ohw.co.kr-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.ohw.co.kr)
+
+</div>
+
+---
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,50:6D28D9,100:A78BFA&height=150&section=footer" />
