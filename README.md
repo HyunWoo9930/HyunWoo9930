@@ -45,6 +45,11 @@ open_to: ["Backend Engineer", "Platform / DevOps", "Java · Kotlin · Spring Eco
 
 ## Experience
 
+### SM2부 · **BNK 시스템** 
+`2026.08 ~ 현재`
+
+BNK 캐피탈 종합감사시스템, 책무시스템 운영 및 유지 보수
+
 ### Backend Engineer · **AtlasNetworks** <sub>(SKT 파트너사)</sub>
 `2021.11 — 2024.02` · 산업기능요원
 
