@@ -1,259 +1,158 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:F97316,100:E11D48&height=220&section=header&text=Backend%20Engineer&fontSize=52&fontColor=fff&desc=Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20Kubernetes&descAlignY=75&descSize=18" />
+<!-- 이미지 속 글자는 tools/build_assets.py 맨 위 데이터를 고치고 다시 실행하면 바뀝니다. -->
 
-<div align="center">
+<p>
+<picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/cover-mobile.svg">
+  <img src="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/cover.svg" width="100%" alt="오현우, Java와 Spring Boot 백엔드 개발자. 추측으로 고르지 않고, 실험으로 검증한 뒤 선택합니다. BNK시스템 SM사업2부, 2026.08부터 현재까지 재직">
+</picture>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=EA580C&center=true&vCenter=true&width=650&lines=Java+%2F+Spring+Boot+Backend+Developer;Builds%2C+Deploys%2C+and+Monitors+to+the+End;Kubernetes+%26+DevOps+Enthusiast)](https://git.io/typing-svg)
+<p>
+  <a href="https://portfolio.ohw.co.kr"><img src="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/link-portfolio.svg" height="40" alt="포트폴리오"></a>
+  <a href="https://velog.io/@ohw9930"><img src="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/link-velog.svg" height="40" alt="기술 블로그"></a>
+  <a href="https://www.linkedin.com/in/%ED%98%84%EC%9A%B0-%EC%98%A4-31b445164/"><img src="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/link-linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="mailto:hw62459930@gmail.com"><img src="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/link-email.svg" height="40" alt="이메일"></a>
+</p>
 
-<br/>
+Java와 Spring Boot로 서비스를 만들고 배포, 모니터링, 부하 테스트까지 직접 해 왔습니다. 지금은 BNK시스템에서 BNK캐피탈의 종합감사시스템과 책무구조도 시스템을 운영하고 유지보수합니다.
 
-![HUFS](https://img.shields.io/badge/HUFS-전자물리학%20%2F%20컴퓨터공학%20복수전공-0D9488?style=flat-square&logo=googlescholar&logoColor=white)
-![SSAFY](https://img.shields.io/badge/SSAFY-15기-F59E0B?style=flat-square&logo=samsung&logoColor=white)
-![Location](https://img.shields.io/badge/Seoul,%20Korea-E11D48?style=flat-square&logo=googlemaps&logoColor=white)
+<p>
+<picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/ledger-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/ledger-dark.svg">
+  <img src="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/ledger-light.svg" width="100%" alt="실적 원장. RumiClean 지도 검색 API p95 16s에서 562ms. StudyPot 같은 예산으로 가능한 AI 호출 160회에서 500회. AtlasNetworks 수집 파이프라인 데이터 손실률 70%에서 10%. 말랑교실 80명 부하 테스트 중 5xx 오류 0건">
+</picture>
+</p>
 
-<br/>
+## 경력 내역
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.ohw.co.kr-EA580C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.ohw.co.kr)
-[![Velog](https://img.shields.io/badge/Velog-Tech%20Blog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@ohw9930)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-오현우-0A66C2?style=for-the-badge&logo=inspire&logoColor=white)](https://www.linkedin.com/in/%ED%98%84%EC%9A%B0-%EC%98%A4-31b445164/)
-[![Email](https://img.shields.io/badge/Email-hw62459930@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hw62459930@gmail.com)
+### BNK시스템
+`2026.08 ~ 현재` SM사업2부
 
-</div>
+- BNK캐피탈 종합감사시스템과 책무구조도 시스템 운영 및 유지보수
 
----
+### AtlasNetworks
+`2021.11 ~ 2024.02` 산업기능요원, SKT 협력 프로젝트 백엔드
 
-## About
+- 네트워크 스위치 250대 이상에 SSH로 접속해 하루 10,000건 넘는 명령 응답을 수집하고 처리
+- RabbitMQ Consumer를 1대에서 4대로 늘리고, 저장 전에 메시지가 지워지던 auto-ack를 manual ack(nack, DLQ)로 바꿔 데이터 손실률 70% → 10%, 처리 속도 20% 향상
+- Kafka, Elasticsearch 파이프라인 안정화와 Grafana 모니터링 대시보드 구축
+- 자주 바뀌는 발주사 요구사항을 회의 방식과 문서화를 개선해 관리
 
-Java / Spring Boot 기반 백엔드 개발자입니다. 코드 작성에서 끝나지 않고 K8s 배포, Prometheus/Grafana 모니터링, 성능 튜닝까지 서비스의 전체 생명주기를 책임지는 것을 지향합니다.
+`Java` `Spring Boot` `RabbitMQ` `Kafka` `Elasticsearch` `Grafana`
 
-<div align="center">
+### 교육과 활동
 
-![](https://img.shields.io/badge/지도%20검색%20API%20p95-16s%20→%20562ms-0D9488?style=for-the-badge)
-![](https://img.shields.io/badge/데이터%20손실률-70%25%20→%2010%25-F97316?style=for-the-badge)
-![](https://img.shields.io/badge/부하%20테스트%2045%2C000%20req-에러율%200%25-E11D48?style=for-the-badge)
+- **SSAFY 15기** `2026.01 ~ 2026.08` 말랑교실 백엔드 리드와 인프라, StudyPot 백엔드
+- **멋쟁이사자처럼 13기 대표** `2025` 30명 넘는 개발자 트랙 운영, 배포 완수율 60% → 100%
+- **한국외국어대학교** 전자물리학, 컴퓨터공학 복수전공
 
-</div>
+## 프로젝트 내역
 
-- **AtlasNetworks** 산업기능요원 — SKT 네트워크 스위치 데이터 파이프라인 운영 (250+ 스위치, 일 10,000+ 건 처리)
-- **SSAFY 15기** 재학 중 (2026.01 ~ )
-- 멋쟁이사자처럼 13기 대표 — 30+ 개발자 리딩, 배포 완수율 60% → 100%
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/stamp-good-dark.svg"><img src="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/stamp-good-light.svg" align="right" width="68" alt="우수상"></picture>
 
-```yaml
-open_to: ["Backend Engineer", "Platform / DevOps", "Java · Kotlin · Spring Ecosystem"]
-```
+### 말랑교실
+**시골 초등학교 복식학급용 화상 수업 서비스** ([시연 영상](https://www.youtube.com/watch?v=TZ-ywJqZjIQ))<br>
+`2026.07 ~ 2026.08` SSAFY 공통 프로젝트, 5인 팀에서 백엔드 리드와 인프라 담당
 
----
+- REST API 92개, STOMP destination 10개 설계. 팀 커밋 573개 중 342개 작성
+- 새로고침하면 퇴장이 기록되지 않던 출석을 LiveKit 웹훅 기준으로 바꿔 해결
+- 선생님이 모두 수업 중일 때 쌓이던 질문을 Redis 대기열로 받아 수업이 끝나는 대로 배정
+- Jenkins 블루-그린 배포와 모니터링 구성, 부하 테스트로 4학급 40명까지 안정 동작 확인
 
-## Experience
+`Java 17` `Spring Boot 4.1` `PostgreSQL 16` `Redis 7` `STOMP` `LiveKit` `Jenkins` `Grafana`
 
-### SM2부 · **BNK 시스템** 
-`2026.08 ~ 현재`
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/stamp-best-dark.svg"><img src="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/stamp-best-light.svg" align="right" width="68" alt="최우수상"></picture>
 
-BNK 캐피탈 종합감사시스템, 책무시스템 운영 및 유지 보수
+### StudyPot
+**AI가 커리큘럼, 할 일, 회고 피드백을 만들어 주는 스터디 관리 서비스** ([코드](https://github.com/StudyPot/StudyPot_BE), [설계 문서](https://github.com/StudyPot/StudyPot_BE/tree/main/docs/specs/adr))<br>
+`2026.04 ~ 2026.06` SSAFY 관통 프로젝트(반 1등), 2인 팀에서 백엔드 전담
 
-### Backend Engineer · **AtlasNetworks** <sub>(SKT 파트너사)</sub>
-`2021.11 — 2024.02` · 산업기능요원
+- 프롬프트에 필요한 데이터만 골라 넣어 같은 예산의 AI 호출을 약 160회에서 500회로 확대
+- 커리큘럼 생성은 `gpt-5-mini`, 나머지는 `gpt-5-nano`로 나누고 기능별 출력 토큰 상한 적용
+- AI 응답과 알림을 RabbitMQ 워커로 넘겨 API가 AI 처리를 기다리지 않게 분리
+- 테이블 26개 설계, 기술 선택의 근거를 ADR 19건으로 기록
 
-SKT 네트워크 스위치 데이터 수집 파이프라인의 백엔드를 담당했습니다.
+`Java 21` `Spring Boot 4` `MySQL 8` `Redis` `RabbitMQ` `OpenAI API` `Docker` `GitHub Actions`
 
-- SSH 원격 접속으로 **250+ 스위치**, 일 **10,000+ 건** CMD 응답 수집/처리 파이프라인 운영
-- RabbitMQ Consumer **1대 → 4대 병렬화** + auto-ack → **manual ack(nack/DLQ)** 전환으로 데이터 손실률 **70% → 10%**, 처리 속도 **+20%**
-- Kafka / ElasticSearch 파이프라인 안정화, Grafana 모니터링 대시보드 구축
-- 잦은 발주사 요구사항 변경을 회의 체계·문서화 개선으로 관리
+### RumiClean
+**에어비앤비 호스트와 청소업체를 연결하는 O2O 매칭 플랫폼** ([쿼리 분석 글](https://velog.io/@ohw9930/EXPLAIN-ANALYZE-1))<br>
+`2025.10부터` 6인 팀 백엔드 리드, 비공개 저장소
 
-`Java` `Spring Boot` `RabbitMQ` `Kafka` `ElasticSearch` `Grafana` `Flutter`
+- 지도 검색 API p95 16s → 562ms. 화면 범위 조건, Projection, 복합 인덱스로 쿼리 209ms → 65ms
+- 공간 인덱스도 실험했지만 154ms로 더 느려 복합 인덱스를 선택
+- JMeter 부하 테스트(3,000명, 45,000건) 에러율 0%, 주요 흐름은 Playwright QA 사이트로 검증
+- K3s로 운영하다가 유지 비용을 낮추려고 EC2 2대, ALB, RDS, ElastiCache 구조로 전환
+- 서버 2대에서 스케줄러가 중복 실행되어 생긴 deadlock을 ShedLock으로 해결
 
----
+`Java 21` `Spring Boot 3` `JPA` `QueryDSL` `MySQL 8` `Redis` `K3s` `ArgoCD` `Prometheus` `Grafana` `Loki`
 
-## Featured Projects
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/stamp-good-dark.svg"><img src="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/stamp-good-light.svg" align="right" width="68" alt="우수상"></picture>
 
-<details open>
-<summary><b>RumiClean — 에어비앤비 호스트 ↔ 청소업체 O2O 매칭 플랫폼</b></summary>
-<br/>
+### Wedit
+**웨딩홀, 스튜디오, 드레스, 메이크업 업체를 찾고 예약하는 결혼 준비 플랫폼** ([시즌톤 버전](https://github.com/wedit-official/2025_SEASONTHON_TEAM_29_BE), [재설계 버전](https://github.com/wedit-official/wedit-backend))<br>
+`2025.08부터` Kakao × Goorm 시즌톤, 백엔드
 
-에어비앤비 호스트와 전문 청소업체를 연결하는 O2O 마켓플레이스. **6인 팀 백엔드 리드**로 API 설계, 성능 최적화, 인프라/모니터링 전반을 담당했습니다.
+- 지역, 가격, 스타일, 하객 수를 조합하는 업체 검색을 QueryDSL 동적 쿼리로 구현
+- 카카오, 구글, 네이버 OAuth2 소셜 로그인과 JWT 인증 구현
 
-| 항목 | 내용 |
-|:---|:---|
-| **Stack** | Java 21 · Spring Boot 3.x · JPA · QueryDSL · MySQL 8 · Redis · K3s · ArgoCD · Prometheus · Grafana · Loki · GitHub Actions |
-| **Scale** | cleaning_requests 약 3만 건 · 옵션 4.5만 건 · JMeter 부하 테스트 45,000 req (3,000 users) 에러율 0% |
-| **Performance** | 지도 검색 API **p95 16s → 562ms** (쿼리 209ms → 65ms) — 줌레벨별 쿼리 분리(Bounds/Cluster/Marker), 카디널리티 기반 복합 인덱스, JPA Projection |
-| **Infra** | K3s + HPA로 pod당 40,000 req 처리, Sealed Secrets, CPU limit/probe 튜닝으로 고부하 재시작 이슈 해결 |
-| **Quality** | Playwright 기반 QA 자동화 사이트 운영 (15개 테스트 시나리오) |
-| **Repository** | Private |
-
-EXPLAIN ANALYZE 기반 병목 분석 → 인덱스/쿼리 구조 개선 → 부하 테스트 검증까지, "측정하고 개선하고 다시 측정하는" 사이클을 끝까지 돌린 프로젝트입니다.
-
-</details>
-
-<details>
-<summary><b>StudyPot — AI 팀장이 있는 스터디 관리 플랫폼 (SSAFY 관통 프로젝트 최우수상)</b></summary>
-<br/>
-
-주간 스터디 사이클(과제 → 수행 체크 → 미수행 사유 → AI 회고 챗봇)을 AI가 팀장처럼 관리해주는 플랫폼. **2인 팀** 백엔드 담당.
-
-| 항목 | 내용 |
-|:---|:---|
-| **Stack** | Java · Spring Boot · MySQL · RabbitMQ · OpenAI API (GPT-4o / 4o-mini) |
-| **Architecture** | RabbitMQ 기반 **LLM 비동기 워커** — API 응답과 LLM 처리 분리로 사용자 대기시간 최소화 |
-| **Data Modeling** | 5개 도메인 **21엔티티 ERD** (v0.1 → v0.6 반복 개선), 자주 조회하는 키는 컬럼 + 가변 데이터는 JSON인 MySQL 하이브리드 구조 |
-| **Engineering Culture** | **ADR 5건** 작성 — 기술 선택의 근거를 문서로 남기는 의사결정 프로세스 |
-| **Cost Design** | 태스크 복잡도에 따른 GPT-4o / 4o-mini 티어링으로 LLM 비용 최적화 |
-| **Recognition** | SSAFY 1학기 관통 프로젝트 **최우수상 (1등)** |
-
-</details>
+`Java 21` `Spring Boot 3.5` `JPA` `QueryDSL` `MySQL 8` `OAuth2` `JWT` `AWS`
 
 <details>
-<summary><b>Wedit — 결혼 준비 통합 플랫폼 (GoormThon 2024 LottieFiles 특별상)</b></summary>
-<br/>
+<summary><b>AI 관련 작업 더 보기</b></summary>
+<br>
 
-웨딩 벤더 탐색부터 계약·결제까지 이어지는 결혼 준비 플랫폼.
-
-| 항목 | 내용 |
-|:---|:---|
-| **Stack** | Java 21 · Spring Boot 3.5.x · MySQL · QueryDSL · OAuth2 + JWT · AWS S3 · Kubernetes |
-| **Payment** | TossPayments **에스크로 결제** 연동 |
-| **File Handling** | S3 Presigned URL 기반 업로드 파이프라인 |
-| **Search** | QueryDSL 동적 조건 검색 구현 |
-| **Recognition** | 구름톤 유니브 3기 단풍톤 LottieFiles 특별상 |
+- **AI 인허가 도우미** `2026` SSAFY × Kakao AI 해커톤 본선. VLM과 OCR로 도면을 읽고, 판정은 Java 룰 엔진이 맡고, 500개 넘는 법령 조문을 3단계 RAG로 찾아 근거 제시
+- **SSAFY AI 챌린지 (VQA)** `2026` Qwen2.5-VL 기반 모델, Kaggle 리더보드 0.94495
+- **멀티모달 폐암 조기 예측** `2025` 학부 졸업논문. ResNet-18과 FC를 결합해 정확도 96.5% (단일 모달보다 7.3%p 높음), Spring Boot와 Flask로 예측 서비스 구현
 
 </details>
 
----
+## 기술 내역
 
-## Achievements
+<p>
+<picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 920px)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Chibernate%2Cmysql%2Cpostgres%2Credis%2Crabbitmq%2Ckafka%2Ckubernetes%2Cdocker%2Caws%2Cjenkins%2Cgithubactions%2Cprometheus%2Cgrafana%2Clinux&amp;perline=8&amp;theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Chibernate%2Cmysql%2Cpostgres%2Credis%2Crabbitmq%2Ckafka%2Ckubernetes%2Cdocker%2Caws%2Cjenkins%2Cgithubactions%2Cprometheus%2Cgrafana%2Clinux&amp;perline=16&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=java%2Cspring%2Chibernate%2Cmysql%2Cpostgres%2Credis%2Crabbitmq%2Ckafka%2Ckubernetes%2Cdocker%2Caws%2Cjenkins%2Cgithubactions%2Cprometheus%2Cgrafana%2Clinux&amp;perline=16&amp;theme=light" alt="Java, Spring, Hibernate, MySQL, PostgreSQL, Redis, RabbitMQ, Kafka, Kubernetes, Docker, AWS, Jenkins, GitHub Actions, Prometheus, Grafana, Linux">
+</picture>
+</p>
 
-<div align="center">
+- **Java, Spring Boot** 실무 2년 4개월, 위 프로젝트 전부
+- **JPA, QueryDSL** RumiClean 지도 검색 Projection, Wedit 조건별 업체 검색
+- **MySQL, PostgreSQL** 실행 계획으로 병목 분석, 복합 인덱스와 공간 인덱스 비교 실험
+- **RabbitMQ, Kafka** manual ack와 DLQ로 유실 추적, AI 응답과 알림 비동기 처리
+- **Redis** AI 호출 횟수 제한, 실시간 배정 대기열
+- **WebSocket(STOMP), LiveKit** 실시간 채팅 배정, 웹훅 기반 출석 처리
+- **Kubernetes, ArgoCD, AWS** EC2에 K3s 직접 구축, HPA, ALB와 RDS 이중화 구성
+- **Jenkins, GitHub Actions** 블루-그린 배포, CI/CD
+- **Prometheus, Grafana, Loki** 모니터링 대시보드, 부하 테스트 측정
 
-<!-- 대표 수상 3개 하이라이트 -->
-<img src="https://img.shields.io/badge/SSAFY%201학기%20관통%20프로젝트-최우수상%20·%201등-E11D48?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/SSAFY%201학기-성적%20우수상-F97316?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/HufsThon%20융합해커톤-최우수상-0D9488?style=for-the-badge&logoColor=white" />
+## 수상 내역
 
-<br/><br/>
+<p>
+<picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/awards-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/awards-dark.svg">
+  <img src="https://raw.githubusercontent.com/HyunWoo9930/HyunWoo9930/main/assets/awards-light.svg" width="100%" alt="2026 최우수상 SSAFY 관통 프로젝트 StudyPot(반 1등), 우수상 SSAFY 공통 프로젝트 말랑교실, 성적우수상 SSAFY 1학기 종합성적. 2025 우수상 Kakao × Goorm 시즌톤 Wedit, 은상 HUFS Coding Festival. 2024 최우수상 HufsThon 융합 해커톤 소상공인 AI 입지 추천, 대상 멋쟁이사자처럼 12기 미니프로젝트, 특별상 구름톤 유니브 단풍톤 LottieFiles">
+</picture>
+</p>
 
-| | Recognition | Details | When |
-|:---:|:---|:---|:---:|
-| ![](https://img.shields.io/badge/1st-E11D48?style=flat-square) | **SSAFY 1학기 관통 프로젝트 최우수상** | StudyPot — AI 스터디 관리 플랫폼 | 2026 |
-| ![](https://img.shields.io/badge/Award-F97316?style=flat-square) | **SSAFY 1학기 성적 우수상** | 학기 성적 우수 | 2026 |
-| ![](https://img.shields.io/badge/1st-E11D48?style=flat-square) | **HufsThon 융합해커톤 최우수상** | 소상공인 AI 입지 추천 서비스 | 2024.11 |
-| ![](https://img.shields.io/badge/2nd-F59E0B?style=flat-square) | **Kakao X Goorm 시즌톤 우수상** | | 2025 |
-| ![](https://img.shields.io/badge/Special-0D9488?style=flat-square) | **GoormThon 유니브 3기 LottieFiles 특별상** | Wedit 웨딩 플랫폼 | 2024.11 |
-| ![](https://img.shields.io/badge/3rd-14B8A6?style=flat-square) | **HUFS Coding Festival 은상** | | 2025.11 |
-| ![](https://img.shields.io/badge/1st-E11D48?style=flat-square) | **멋쟁이사자처럼 12기 미니프로젝트 대상** | | 2024 |
-| ![](https://img.shields.io/badge/Lead-EA580C?style=flat-square) | **멋쟁이사자처럼 13기 대표** | 30+ 개발자 리딩 · 배포 완수율 60% → 100% | 2025 |
-| ![](https://img.shields.io/badge/Finalist-F43F5E?style=flat-square) | **SSAFY × Kakao Tech Bootcamp AI Hackathon** | AI 인허가 도우미 — VLM + Rule Engine + 3-tier RAG | 2026 |
+## 자격과 어학
 
-</div>
+- **자격** 정보처리기사 `2026.06`, SQLD `2026.03`
+- **코딩** Samsung SW 역량테스트 A형 `2026.02`, [solved.ac Gold II](https://solved.ac/profile/ohw9930)
+- **어학** TOEIC 830 `2025.11`, OPIc IM1 `2026.02`
 
----
-
-## Tech Stack
-
-<div align="center">
-
-### Languages
-<img src="https://skillicons.dev/icons?i=java,kotlin,python,c,cpp,cs&theme=light" />
-
-### Backend & Databases
-<img src="https://skillicons.dev/icons?i=spring,hibernate,mysql,postgres,redis,rabbitmq,elasticsearch&theme=light" />
-
-### Cloud, DevOps & Tooling
-<img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,linux,prometheus,grafana,githubactions,nginx&theme=light" />
-
-### Mobile & Etc
-<img src="https://skillicons.dev/icons?i=flutter,dart,unity,pytorch,tensorflow,idea,figma,notion&theme=light" />
-
-</div>
-
----
-
-## AI / ML Expertise
-
-<div align="center">
-
-| Domain | Proficiency | Details |
-|:---|:---:|:---|
-| **LLM Application** | ★★★★☆ | GPT-4o / 4o-mini 태스크 복잡도별 티어링, RabbitMQ 비동기 LLM 워커, RAG 파이프라인 (법령 500+ 조문 3-tier RAG) |
-| **VLM / Vision** | ★★★☆☆ | Qwen2.5-VL 기반 VQA (Kaggle LB 0.94495), GPT-4o Vision + OCR 도면 분석 파이프라인 |
-| **Deep Learning** | ★★★☆☆ | 멀티모달 폐암 조기 예측 (ResNet-18 + FC, 정확도 96.5%, 단일 모달 대비 +7.3%p) — 학부 졸업논문 |
-| **MLOps 연계** | ★★★☆☆ | Spring Boot ↔ Flask AI 서버 연동, 앙상블 전략 설계 (Optuna Bayesian Optimization, Stacking) |
-
-</div>
-
----
-
-## Certifications
-
-<div align="center">
-
-### 국가기술자격
-![정보처리기사](https://img.shields.io/badge/정보처리기사-2026.06-0D9488?style=for-the-badge&logo=googletasks&logoColor=white)
-![SQLD](https://img.shields.io/badge/SQLD-2026.03-F59E0B?style=for-the-badge&logo=mysql&logoColor=white)
-![정보처리기능사](https://img.shields.io/badge/정보처리기능사-2023.09-E11D48?style=for-the-badge&logo=googletasks&logoColor=white)
-
-### 역량 · 어학
-![Samsung SW A형](https://img.shields.io/badge/Samsung%20SW%20역량테스트%20A형-2026.02-EA580C?style=for-the-badge&logo=samsung&logoColor=white)
-![TOEIC](https://img.shields.io/badge/TOEIC-830-10B981?style=for-the-badge&logo=bookstack&logoColor=white)
-![OPIc](https://img.shields.io/badge/OPIc-IM1-FB923C?style=for-the-badge&logo=bookstack&logoColor=white)
-
-</div>
-
----
-
-## Coding Profiles
-
-<div align="center">
-
-[![Solved.ac](http://mazassumnida.wtf/api/v2/generate_badge?boj=ohw9930)](https://solved.ac/ohw9930/)
-
-![Baekjoon](https://img.shields.io/badge/Baekjoon-Gold%20Tier-EFBF04?style=for-the-badge&logo=baekjoon&logoColor=white)
-![Language](https://img.shields.io/badge/Solve%20with-Java-EA580C?style=for-the-badge&logo=openjdk&logoColor=white)
-
-</div>
-
----
-
-## Current Focus
-
-```yaml
-learning:
-  - "김영한 JPA 로드맵 — 영속성 컨텍스트부터 성능 최적화까지"
-  - "Kubernetes 운영 심화 (HPA 튜닝, 리소스 최적화)"
-building:
-  - "StudyPot — LLM 비동기 워커 기반 AI 스터디 플랫폼"
-  - "RumiClean — 프로덕션 HA 아키텍처 마이그레이션"
-exploring:
-  - "LLM 서빙 아키텍처와 비용 최적화"
-  - "관측 가능성(Observability) — Prometheus / Grafana / Loki 스택"
-open_to:
-  - "Backend Engineer 포지션"
-  - "기술 블로그 협업 & 스터디"
-```
-
----
-
-## Latest Blog Posts
+## 최근 글
 
 <!-- BLOG-POST-LIST:START -->
-<!-- GitHub Actions(blog-post-workflow)로 Velog 최신 글이 자동 갱신되는 영역 -->
+- `2026.07.16` [WebRTC - &lpar;1&rpar;](https://velog.io/@ohw9930/WebRTC-1)
+- `2026.07.16` [SSAFY/싸피 15기 성적우수자, 관통프로젝트 최우수상 1학기 리뷰](https://velog.io/@ohw9930/SSAFY%EC%8B%B8%ED%94%BC-15%EA%B8%B0-%EC%84%B1%EC%A0%81%EC%9A%B0%EC%88%98%EC%9E%90-%EA%B4%80%ED%86%B5%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B5%9C%EC%9A%B0%EC%88%98%EC%83%81-1%ED%95%99%EA%B8%B0-%EB%A6%AC%EB%B7%B0)
+- `2026.06.16` [EXPLAIN ANALYZE &lpar;1&rpar;](https://velog.io/@ohw9930/EXPLAIN-ANALYZE-1)
+- `2026.06.13` [Spring Boot + RabbitMQ &lpar;6&rpar;](https://velog.io/@ohw9930/Spring-Boot-RabbitMQ-6)
+- `2026.06.12` [Spring Boot + RabbitMQ &lpar;5&rpar;](https://velog.io/@ohw9930/Spring-Boot-RabbitMQ-5)
+
 <!-- BLOG-POST-LIST:END -->
 
-➡️ 더 많은 글은 [Velog](https://velog.io/@ohw9930)에서
-
----
-
-## Connect
-
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/Gmail-hw62459930@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hw62459930@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-HyunWoo9930-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HyunWoo9930)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-오현우-0A66C2?style=for-the-badge&logo=inspire&logoColor=white)](https://www.linkedin.com/in/%ED%98%84%EC%9A%B0-%EC%98%A4-31b445164/)
-[![Velog](https://img.shields.io/badge/Velog-@ohw9930-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@ohw9930)
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.ohw.co.kr-EA580C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.ohw.co.kr)
-
-</div>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:F97316,100:E11D48&height=150&section=footer" />
+전체 글은 [Velog](https://velog.io/@ohw9930)에 있습니다.
