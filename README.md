@@ -147,11 +147,11 @@ Java와 Spring Boot로 서비스를 만들고 배포, 모니터링, 부하 테�
 ## 최근 글
 
 <!-- BLOG-POST-LIST:START -->
+- `2026.12.29` [HashMap은 왜 O&lpar;1&rpar;인가 — 해시 충돌·리사이징·트리화, 그리고 equals/hashCode 계약](https://velog.io/@ohw9930/HashMap%EC%9D%80-%EC%99%9C-O1%EC%9D%B8%EA%B0%80-%ED%95%B4%EC%8B%9C-%EC%B6%A9%EB%8F%8C%EB%A6%AC%EC%82%AC%EC%9D%B4%EC%A7%95%ED%8A%B8%EB%A6%AC%ED%99%94-%EA%B7%B8%EB%A6%AC%EA%B3%A0-equalshashCode-%EA%B3%84%EC%95%BD)
 - `2026.07.16` [WebRTC - &lpar;1&rpar;](https://velog.io/@ohw9930/WebRTC-1)
 - `2026.07.16` [SSAFY/싸피 15기 성적우수자, 관통프로젝트 최우수상 1학기 리뷰](https://velog.io/@ohw9930/SSAFY%EC%8B%B8%ED%94%BC-15%EA%B8%B0-%EC%84%B1%EC%A0%81%EC%9A%B0%EC%88%98%EC%9E%90-%EA%B4%80%ED%86%B5%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B5%9C%EC%9A%B0%EC%88%98%EC%83%81-1%ED%95%99%EA%B8%B0-%EB%A6%AC%EB%B7%B0)
 - `2026.06.16` [EXPLAIN ANALYZE &lpar;1&rpar;](https://velog.io/@ohw9930/EXPLAIN-ANALYZE-1)
 - `2026.06.13` [Spring Boot + RabbitMQ &lpar;6&rpar;](https://velog.io/@ohw9930/Spring-Boot-RabbitMQ-6)
-- `2026.06.12` [Spring Boot + RabbitMQ &lpar;5&rpar;](https://velog.io/@ohw9930/Spring-Boot-RabbitMQ-5)
 
 <!-- BLOG-POST-LIST:END -->
 
